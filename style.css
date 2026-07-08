@@ -1,0 +1,111 @@
+*{margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background: #eeeeee;
+}
+
+.container{
+    width: 95%;
+    height:95vh;
+    margin:20px auto;
+    display :flex;
+    border-radius: 25px;
+    overflow:hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,.15);
+
+}
+
+.left{
+    flex:6;
+    background: #f9c300;
+    position: relative;
+
+}
+.right{
+    flex: 4;
+    background: #fff8dd;
+    position: relative;
+}
+
+.logo{
+    width:150px;
+    position:absolute;
+    top: 35px;
+    left: 40px;
+
+}
+
+.content{
+    width: 480px;
+    margin-top: 160px;
+    margin-left:80px;
+}
+
+.content h5{
+    letter-spacing: 8px;
+    font-weight:600;
+    margin-bottom: 20px;
+}
+.content h1{
+    font-size: 110px;
+    line-height: 1;
+    margin-bottom: 25px;
+}
+.content p{
+    font-size: 18px;
+    line-height:1.8;
+    color: #222;
+}
+.page{
+    display: flex;
+    align-items: center;
+    margin-top: 60px;
+    gap: 20px;
+
+}
+.line{
+    width: 60px;
+    height: 3px;
+    background:black ;
+}
+
+.menu{
+    position:absolute;
+    top: 35px;
+    right: 40px;
+    font-size: 45px;
+    cursor: pointer;
+
+}
+
+.pikachu{
+    width:650px;
+    position:absolute;
+    left:-180px;
+    bottom:20px;
+
+}
+
+.dots{
+    position:absolute;
+    right:35px;
+    top:50%;
+    transform:translateY(-50%);
+    display: flex;
+    flex-direction:column ;
+    gap:18px;
+}
+.dots span{
+    width: 12px;
+    height:12px;
+    border-radius:50%;
+    background:#f8c300;
+
+}
+.dots .active{
+    background: black;
+}
